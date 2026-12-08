@@ -1,7 +1,16 @@
 Game.registerMod("extensive axtensions", {
   init: function() {
-    Game.Notify('Mod loaded', 'Extensive Axtensions is active', [16,5]);
-    Game.Loader.Replace('wrinkler.png', 'https://raw.githubusercontent.com/AdyaLucifer/Extensive-Axtensions/refs/heads/main/assets/Void_Wrinkler.png');
+    Game.Notify('Mod loaded', 'Extensive Axtensions is active now', [16,5]);
+
+    var img = new Image();
+    img.crossOrigin = 'anonymous';
+    img.onload = function() {
+      Game.Loader.assets['wrinkler.png'] = img;
+    };
+    img.onerror = function() {
+      Game.Notify('Image failed', 'Could not load wrinkler sprite', [10,6]);
+    };
+    img.src = 'https://raw.githubusercontent.com/AdyaLucifer/Extensive-Axtensions/refs/heads/main/assets/Void_Wrinkler.png';
 
     // gameplay code goes here
   }
