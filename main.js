@@ -1,6 +1,6 @@
 Game.registerMod('extensive-axtensions', {
   init: function () {
-    var img = 'https://github.com/AdyaLucifer/Extensive-Axtensions/blob/main/assets/Void_Wrinkler.png';
+    var img = 'https://github.com/AdyaLucifer/Extensive-Axtensions/blob/main/assets/Void_Wrinkler.png'; ?raw=true
 
     Game.Loader.Replace('wrinkler.png', img);
     Game.Loader.Replace('shinyWrinkler.png', img);
