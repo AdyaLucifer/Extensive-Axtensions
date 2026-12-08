@@ -1,18 +1,12 @@
 Game.registerMod('extensive-axtensions', {
   init: function () {
-    var cdn = 'https://' + 'cdn.' + 'jsdelivr.net/gh/AdyaLucifer/Extensive-Axtensions@main/';
-    var base = this.dir ? this.dir + '/' : cdn;
-    var spriteUrl = base + 'assets/Void_Wrinkler.png?v=6';
+    var base = this.dir ? this.dir + '/' : ('https://' + 'cdn.jsdelivr.net/gh/AdyaLucifer/Extensive-Axtensions@main/');
+    var img = base + 'assets/Void_Wrinkler.png';
 
-    var targets = ['wrinkler.png', 'shinyWrinkler.png', 'winterWrinkler.png'];
-    for (var i = 0; i < targets.length; i++) {
-      var name = targets[i];
-      if (!Game.Loader.assets[name]) {
-        Game.Loader.Load([name]);
-      }
-      Game.Loader.Replace(name, spriteUrl);
-    }
+    Game.Loader.Replace('wrinkler.png', img);
+    Game.Loader.Replace('shinyWrinkler.png', img);
+    Game.Loader.Replace('winterWrinkler.png', img);
 
-    Game.Notify('Extensive Axtensions v6!', 'Void Wrinkler loaded!', [19, 8], 5);
+    Game.Notify('Void Wrinkler Active!', 'Loaded purple wrinkler sprite.', [19, 8], 4);
   }
 });
