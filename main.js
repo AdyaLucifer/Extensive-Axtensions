@@ -2,14 +2,22 @@ Game.registerMod('extensive-axtensions', {
   init: function () {
     var cdn = 'https://' + 'cdn.' + 'jsdelivr.net/gh/AdyaLucifer/Extensive-Axtensions@main/';
     var base = this.dir ? this.dir + '/' : cdn;
-    var spriteUrl = base + 'assets/Void_Wrinkler.png?v=3';
+    var spriteUrl = base + 'assets/Void_Wrinkler.png?v=5';
 
-    var targets = ['wrinkler.png', 'shinyWrinkler.png', 'winterWrinkler.png'];
+    // Directly set .src on existing/created Pic entries
+    var targets = ['wrinkler.png', 'shinyWrinkler.png', 'winterWrinkler.png', 'christmasWrinkler.png'];
     for (var i = 0; i < targets.length; i++) {
-      Pic(targets[i]);
-      Game.Loader.Replace(targets[i], spriteUrl);
+      var img = Pic(targets[i]);
+      img.src = spriteUrl;
     }
 
-    Game.Notify('Extensive Axtensions v3!', 'Loaded: ' + spriteUrl, [19, 8], 5);
+    var testImg = new Image();
+    testImg.onload = function () {
+      Game.Notify('Purple Wrinkler Loaded!', testImg.naturalWidth + 'x' + testImg.naturalHeight + 'px', [19, 8], 6);
+    };
+    testImg.onerror = function () {
+      Game.Notify('URL 404 / Failed!', spriteUrl, [19, 8], 8);
+    };
+    testImg.src = spriteUrl;
   }
 });
