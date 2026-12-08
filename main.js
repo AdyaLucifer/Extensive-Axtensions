@@ -1,7 +1,7 @@
 Game.registerMod("extensive axtensions", {
   init: function() {
-    var base = 'https://cdn.jsdelivr.net/gh/AdyaLucifer/Extensive-Axtensions@main/assets/';
-    Game.Loader.Replace('wrinkler.png', base + 'Void_Wrinkler.png');
+    Game.Notify('Mod loaded', 'Extensive Axtensions is active', [16,5]);
+    Game.Loader.Replace('wrinkler.png', 'https://raw.githubusercontent.com/AdyaLucifer/Extensive-Axtensions/refs/heads/main/assets/Void_Wrinkler.png');
 
     // gameplay code goes here
   }
