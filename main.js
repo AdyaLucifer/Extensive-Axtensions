@@ -1,12 +1,11 @@
 Game.registerMod('extensive-axtensions', {
   init: function () {
-    var base = this.dir ? this.dir + '/' : ('https://' + 'cdn.jsdelivr.net/gh/AdyaLucifer/Extensive-Axtensions@main/');
-    var img = base + 'assets/Void_Wrinkler.png';
+    var img = 'https://github.com/AdyaLucifer/Extensive-Axtensions/blob/main/assets/Void_Wrinkler.png';
 
     Game.Loader.Replace('wrinkler.png', img);
     Game.Loader.Replace('shinyWrinkler.png', img);
     Game.Loader.Replace('winterWrinkler.png', img);
 
-    Game.Notify('Void Wrinkler Active!', 'Loaded purple wrinkler sprite.', [19, 8], 4);
+    Game.Notify('Extensive Axtensions Loaded!', 'Void Wrinkler sprite active.', [19, 8], 4);
   }
 });
