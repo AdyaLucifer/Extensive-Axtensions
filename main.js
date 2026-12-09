@@ -1,6 +1,6 @@
 Game.registerMod("extensive axtensions", {
   init: function() {
-    Game.Notify('Mod loaded', 'Extensive Axtensions is active right now!', [16,5]);
+    Game.Notify('Mod loaded', 'Extensive Axtensions V0.1 is active!', [16,5]);
 
     var base = 'https://raw.githubusercontent.com/AdyaLucifer/Extensive-Axtensions/refs/heads/main/assets/';
 
